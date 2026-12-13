@@ -4,9 +4,9 @@
 <p align="center">Pedidos online para marmitarias e restaurantes: o cliente monta a marmita no celular e a cozinha recebe tudo num painel.</p>
 
 <p align="center">
-  <img src="docs/telas/site-celular.png" alt="Site do cliente no celular" width="260">
+  <img src="docs/telas/site-celular-creme.png" alt="Site do cliente no celular" width="260">
   &nbsp;
-  <img src="docs/telas/site-computador.png" alt="Site do cliente no computador" width="520">
+  <img src="docs/telas/site-computador-creme.png" alt="Site do cliente no computador" width="520">
 </p>
 
 ## O que faz
@@ -28,7 +28,7 @@
   - chave Tem/Esgotou em cada prato.
 - Relatórios, pagamento online e usuários com permissões.
 
-<p align="center"><img src="docs/telas/painel-computador.png" alt="Painel de pedidos" width="720"></p>
+<p align="center"><img src="docs/telas/painel-computador-creme.png" alt="Painel de pedidos" width="720"></p>
 
 ## Como é feito
 
