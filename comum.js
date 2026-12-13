@@ -79,7 +79,7 @@ const TEMAS=[["claro","Claro","<circle cx='12' cy='12' r='4'/><path d='M12 2.5v2
  ["escuro","Escuro","<path d='M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z'/>"],
  ["sistema","Sistema","<rect x='3' y='4.5' width='18' height='12' rx='2'/><path d='M8.5 20h7M12 16.5V20'/>"]];
 const escuroSistema=matchMedia("(prefers-color-scheme: dark)");
-function lerTema(){try{return localStorage.getItem(chave("tema"))||"sistema"}catch(e){return "sistema"}}
+function lerTema(){try{return localStorage.getItem(chave("tema"))||"claro"}catch(e){return "claro"}}
 function aplicarTema(t){const r=document.documentElement;if(t=="claro")r.dataset.theme="light";else if(t=="escuro")r.dataset.theme="dark";else delete r.dataset.theme;
  const esc=t=="escuro"||(t=="sistema"&&escuroSistema.matches),m=document.querySelector('meta[name="theme-color"]');if(m)m.content=esc?"#0F1A16":"#F7F2E8"}
 function montarTema(){const E=$("tema");if(!E)return;const t=lerTema();E.innerHTML="";
