@@ -1,0 +1,5 @@
+# Pastas de trabalho que não fazem parte do site: respondem "não encontrado"
+/supabase/*  /  404!
+/docs/*      /  404!
+/tests/*     /  404!
+/package.json  /  404!

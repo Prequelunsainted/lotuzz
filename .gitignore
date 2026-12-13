@@ -1,0 +1,23 @@
+# Lotuzz · o que NÃO vai para o GitHub (continua no computador)
+
+# documentos internos: auditoria com falhas em aberto, planos e decisões da empresa
+docs/superpowers/
+docs/auditoria-40-requisitos.md
+docs/2026-12-13-levantamento-geral.md
+docs/2026-12-02-lotuzz-rebranding-design.md
+docs/2026-12-13-visual-comanda-design.md
+# prévias e prints antigos (o visual mudou; os atuais ficam em docs/telas)
+docs/previa-visual/
+docs/capturas/
+# banco antigo do primeiro cliente (substituído por supabase/banco-lotuzz.sql)
+supabase/banco-inicial-01-10.sql
+
+# segredos e coisas de máquina
+.env
+.env.*
+supabase/.temp/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+docs/interno/

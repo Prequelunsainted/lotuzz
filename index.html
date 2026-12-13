@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="manifest" href="cliente.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script src="tema-inicio.js?v=20261213c"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7F2E8"><title>Pedidos · Lotuzz</title>
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="icone.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css?v=20261213c"></head><body>
+<div class="previa hid" id="previa" role="status">Modo prévia · nenhum pedido é enviado</div>
+<header class="topo">
+ <div class="marcaT"><img id="logoIc" src="logo-64.png" alt="" width="30" height="30"><span id="nomeTopo">Lotuzz</span></div>
+ <div class="topoD"><span id="st" class="st"></span><div class="tema" id="tema" role="group" aria-label="Tema da tela"></div></div>
+</header>
+<!-- ordem de leitura: 1 prato do dia · 2 horário · 3 preço · 4 botão -->
+<section class="hero" id="hero" aria-labelledby="hNome">
+ <figure class="heroF sem" id="heroF"><img id="heroImg" alt=""></figure>
+ <div class="heroTx">
+  <p class="rotH" id="hSub">Hoje tem</p>
+  <h1 id="hNome">Cardápio do dia</h1>
+  <p class="heroInfo" id="hInfo"></p>
+  <button class="btn" id="hBtn" data-acao="ir-montar">Montar minha marmita<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+ </div>
+</section>
+<main>
+ <section id="pgBox" class="mesa hid" aria-live="polite"></section>
+ <div id="closedW" class="warn off hid"></div>
+ <div id="semW" class="warn hid">Hoje não tem cardápio cadastrado. Volte no próximo dia útil.</div>
+ <div class="info" id="info"></div>
+ <div class="grid" id="cliGrid">
+  <div>
+   <section class="bloco" id="montar" aria-labelledby="tMarm"><h2 id="tMarm">Monte sua marmita</h2><p class="aviso5" id="aviso5"></p><p class="aviso5" id="avisoCanc"></p><div id="mcs"></div></section>
+   <section class="bloco" aria-labelledby="tBeb">
+    <h2 id="tBeb">Para beber</h2><p class="dica">Opcional.</p>
+    <div class="sec">Sucos naturais <small>300 ml</small></div><div class="beb" id="oSuco"></div>
+    <div class="sec">Refrigerantes <small>350 ml</small></div><div class="beb" id="oRef"></div>
+   </section>
+  </div>
+  <aside class="side picoteB" id="sac" aria-label="Sua comanda">
+   <div class="sideT"><div class="rotulo">Comanda</div><button class="x fechaC" id="fechaC" data-acao="fechar-comanda" aria-label="Fechar a comanda"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="itens"></div>
+   <div class="row totL"><b>Total</b><span class="tot" id="tot">R$ 0,00</span></div>
+   <p class="mut">Retirada no balcão. O pagamento você escolhe no próximo passo.</p>
+   <p class="mut cancTx" id="cancSide"></p>
+   <p id="falta" class="falta" role="status"></p>
+   <button class="btn w" id="env" data-acao="fechar-pedido">Fechar pedido</button>
+  </aside>
+ </div>
+</main>
+<footer class="rod"><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos de uso</a><span>Feito com <b>Lotuzz</b></span></footer>
+<div class="fx hid" id="fx"><div class="fxC" id="fxC" role="dialog" aria-modal="true" aria-label="Fechar pedido"></div></div>
+<div class="mob vazia" id="mob"><button class="abre" data-acao="ver-comanda" aria-label="Ver a comanda"><span class="rotulo" id="mQtd">Comanda</span><b class="tot" id="mTot">R$ 0,00</b></button><button class="btn" data-acao="fechar-pedido">Fechar pedido</button></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="comum.js?v=20261213c"></script>
+<script src="cliente.js?v=20261213c"></script>
+</body></html>
