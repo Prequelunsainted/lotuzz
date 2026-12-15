@@ -1,4 +1,4 @@
-# Lotuzz · regras do visual (upgrade de 13/12/2026)
+# Lotuzz · regras do visual (revisão de 15/12/2026)
 
 Estilo: **Minimalismo + Design Editorial**. O cardápio do dia é o assunto, então o prato é o protagonista e o resto fica quieto. A ideia de "comanda de balcão" foi mantida.
 
@@ -27,16 +27,21 @@ Contraste conferido:
 - botão 6,7:1 no claro e 8,8:1 no escuro.
 
 ## Fontes
-- Bricolage Grotesque 800: títulos.
-- Instrument Sans: texto.
+- Bricolage Grotesque 600: títulos.
+- Instrument Sans 400 a 600: texto e rótulos.
 - JetBrains Mono: números (preço, horário, pedido).
 
 ## Ícones da tela
 Traço de 1,8, pontas arredondadas, cor do texto. Sem emoji na tela.
 
+## Rótulos e etiquetas
+- Rótulo em frase normal, sem maiúsculas espaçadas. Maiúsculas só no carimbo e no papel impresso.
+- Situação (Aberto, Ao vivo) é um ponto e o texto, sem pílula e sem pulsar.
+- O picote de papel é só da comanda.
+
 ## Fotos
-- Prato: proporção 4:5, cantos de 20 px.
-- Topo: foto grande que se funde no creme.
+- Prato: quadrada no celular e 3:2 no computador, cantos de 12 px.
+- Topo: foto grande e inteira, sem véu; o texto fica fora dela.
 - Luz quente.
 
 ## Ordem de leitura do cliente

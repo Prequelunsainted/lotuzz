@@ -48,7 +48,7 @@ Com `config.js` vazio, o site e o painel abrem em **modo prévia**: cardápio de
 
 ```bash
 npx serve .          # ou qualquer servidor estático
-node --test tests/   # testes do código comum
+node --test          # testes do código comum
 ```
 
 Para usar de verdade, siga [`supabase/LEIA-ME.md`](supabase/LEIA-ME.md):

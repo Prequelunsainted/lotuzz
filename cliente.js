@@ -40,7 +40,7 @@ function render(){
  $("avisoCanc").textContent=taxaCanc(D)?txtCanc(D):"";
  $("cancSide").textContent=taxaCanc(D)?txtCanc(D):"";
  $("aviso5").textContent="Segundo prato ou adicional (carne, frango, ovo): + "+R(D.ad)+" cada.";
- $("info").innerHTML=tem?selo(ICO.h,(ab?"Peça até ":"Pedidos encerrados às ")+hh(D.ate),"retirada no balcão",!ab)+selo(ICO.p,"Pagamento",PG.ativo?(PG.entrega!==false?"online ou na retirada":"online, com "+txtOnline()):"na retirada"):"";
+ $("info").innerHTML=tem?selo(ICO.h,"Retirada","no balcão")+selo(ICO.p,"Pagamento",PG.ativo?(PG.entrega!==false?"online ou na retirada":"online, com "+txtOnline()):"na retirada"):"";
  const S=$("st");S.innerHTML="<i></i>";S.append(!tem?"Sem cardápio":ab?"Aberto até "+hh(D.ate):"Encerrado");S.className="st"+(ab&&tem?"":" off");
  $("closedW").textContent="Os pedidos de hoje foram encerrados às "+hh(D.ate)+". Volte no próximo dia útil.";
  $("closedW").classList.toggle("hid",ab||!tem);$("semW").classList.toggle("hid",tem);$("cliGrid").classList.toggle("hid",!tem||!ab);$("mob").classList.toggle("hid",!tem||!ab);
